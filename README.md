@@ -1,6 +1,6 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="840" alt="Siddhant Singh: I build ML systems that cite their sources. Winner, Avinya, March 2025"></picture></p>
 
-<p><a href="https://www.linkedin.com/in/siddhant1879singh/"><img src="https://img.shields.io/badge/LinkedIn-5B45E0?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:siddhant1879@gmail.com"><img src="https://img.shields.io/badge/Email-5B45E0?style=for-the-badge" alt="Email"></a></p>
+<p><a href="https://siddhant1879singh.onrender.com"><img src="https://img.shields.io/badge/%F0%9F%9A%80_View_My_Portfolio-C2410C?style=for-the-badge" alt="View my portfolio" height="40"></a> <a href="https://www.linkedin.com/in/siddhant1879singh/"><img src="https://img.shields.io/badge/LinkedIn-5B45E0?style=for-the-badge" alt="LinkedIn" height="40"></a> <a href="mailto:siddhant1879@gmail.com"><img src="https://img.shields.io/badge/Email-5B45E0?style=for-the-badge" alt="Email" height="40"></a></p>
 
 ### Projects
 
