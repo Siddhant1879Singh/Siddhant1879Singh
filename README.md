@@ -5,9 +5,9 @@
 ### Projects
 
 <p><a href="https://github.com/Siddhant1879Singh/FinVoice-Agentic-AI-Finance-Operations-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/finvoice-dark.svg"><img src="./assets/finvoice-light.svg" width="418" alt="FinVoice: AI finance operations assistant"></picture></a>
+<a href="https://github.com/Siddhant1879Singh/DevFlow-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/devflow-dark.svg"><img src="./assets/devflow-light.svg" width="418" alt="DevFlow AI: Autonomous software engineering platform"></picture></a>
 <a href="https://github.com/Siddhant1879Singh/AgentBench---Autonomous-Agent-Evaluation-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/agentbench-dark.svg"><img src="./assets/agentbench-light.svg" width="418" alt="AgentBench: Benchmarking for AI agents"></picture></a>
 <a href="https://github.com/Siddhant1879Singh/Adwise-AI-Powered-Customer-Acquisition-Marketing-Intelligence-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/adwise-dark.svg"><img src="./assets/adwise-light.svg" width="418" alt="AdWise: Marketing intelligence platform"></picture></a>
-<a href="https://github.com/Siddhant1879Singh/DevFlow-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/devflow-dark.svg"><img src="./assets/devflow-light.svg" width="418" alt="DevFlow AI: Autonomous software engineering platform"></picture></a>
 <a href="https://github.com/Siddhant1879Singh/TaskFlow-fault-tolerant-distributed-task-queue-with-retries-and-crash-recovery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/taskflow-dark.svg"><img src="./assets/taskflow-light.svg" width="418" alt="TaskFlow: Fault-tolerant distributed job queue"></picture></a>
 </p>
 
