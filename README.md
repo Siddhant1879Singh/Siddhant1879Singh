@@ -1,4 +1,4 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="840" alt="Siddhant Singh: I build ML systems that cite their sources. Winner, Avinya, March 2025"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="840" alt="Siddhant Singh: I build ML systems that cite their sources. "></picture></p>
 
 <p><a href="https://siddhant1879singh.onrender.com"><img src="https://img.shields.io/badge/%F0%9F%9A%80_View_My_Portfolio-C2410C?style=for-the-badge" alt="View my portfolio" height="40"></a> <a href="https://www.linkedin.com/in/siddhant1879singh/"><img src="https://img.shields.io/badge/LinkedIn-5B45E0?style=for-the-badge" alt="LinkedIn" height="40"></a> <a href="mailto:siddhant1879@gmail.com"><img src="https://img.shields.io/badge/Email-5B45E0?style=for-the-badge" alt="Email" height="40"></a></p>
 
@@ -14,7 +14,7 @@
 ### Experience and honors
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg"><img src="./assets/experience-light.svg" width="418" alt="Experience: SDE Intern at Oracle, B.Tech at NIT Warangal"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/honors-dark.svg"><img src="./assets/honors-light.svg" width="418" alt="Honors: JEE Main AIR 1879, JEE Advanced AIR 4808, Winner of Avinya March 2025"></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/honors-dark.svg"><img src="./assets/honors-light.svg" width="418" alt="Honors: JEE Main AIR 1879, JEE Advanced AIR 4808 "></picture></p>
 
 ### Stack
 
